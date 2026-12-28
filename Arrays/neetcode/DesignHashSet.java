@@ -1,4 +1,4 @@
-package arrays;
+package com.takeyouforward.Arrays.neetcode;
 
 import java.util.ArrayList;
 import java.util.List;

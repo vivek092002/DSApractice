@@ -1,4 +1,4 @@
-package arrays;
+package com.takeyouforward.Arrays.neetcode;
 
 public class removeElement {
     public static void main(String[] args) {

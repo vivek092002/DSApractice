@@ -1,8 +1,7 @@
-package arrays;
+package com.takeyouforward.Arrays.neetcode;
 
 import java.util.Arrays;
 import java.util.HashMap;
-import java.util.HashSet;
 
 public class twoSum {
     public static void main(String[] args) {
